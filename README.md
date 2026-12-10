@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">👩🏼‍💻Olá rede, eu sou a Gih<br>Sou estudante de ads (análise desenvolvimento de sistemas), tenho conhecimento em front end e back end</p>
+<p align="left">👩🏼‍💻Olá rede, eu sou a Giovana<br>Sou estudante de ads (análise desenvolvimento de sistemas), tenho conhecimento em front end e back end</p>
 
 ###
 
